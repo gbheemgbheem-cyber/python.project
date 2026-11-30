@@ -1,0 +1,10 @@
+# Personal Notes Organizer Dependencies
+# ====================================
+# Modern Web Interface:
+streamlit>=1.30.0
+pandas>=2.0.0
+
+# Optional development and testing tools:
+pytest>=8.0.0
+black>=24.0.0
+flake8>=7.0.0

@@ -1,0 +1,104 @@
+=======================================================================
+                      PERSONAL NOTES ARCHIVE REPORT                    
+ Generated: 2026-11-22 10:44:34 | Total Notes: 10
+=======================================================================
+
+[1] Data Structures and Algorithms Exam (NOTE-001)
+    Category: College         Priority: High       Status: In Progress
+    Deadline: 2026-11-25      Tags: #algorithms, #computer-science, #exam, #study
+    Created:  2026-11-22        Updated: 2026-11-22
+    -----------------------------------------------------------------
+    Content:
+      Revise Binary Search Trees AVL rotations Graph BFS/DFS and Dynamic Programming knapsack problem before the midterms.
+
+=======================================================================
+
+[2] Hackathon Pitch Presentation (NOTE-002)
+    Category: Projects        Priority: High       Status: Pending
+    Deadline: 2026-11-23      Tags: #demo, #hackathon, #pitch, #presentation
+    Created:  2026-11-22        Updated: 2026-11-22
+    -----------------------------------------------------------------
+    Content:
+      Prepare 5-minute slide deck covering problem statement architecture demo video and tech stack Q&A for judges.
+
+=======================================================================
+
+[3] Monthly Apartment Budget Review (NOTE-003)
+    Category: Personal        Priority: Medium     Status: Completed
+    Deadline: 2026-11-15      Tags: #budget, #finance, #money, #planning
+    Created:  2026-11-22        Updated: 2026-11-22
+    -----------------------------------------------------------------
+    Content:
+      Audit grocery expenses utility bills subscription services and allocate 20% to emergency savings account.
+
+=======================================================================
+
+[4] AI-Powered Recipe Generator Idea (NOTE-004)
+    Category: Ideas           Priority: Low        Status: Pending
+    Deadline: None            Tags: #ai, #python, #recipe, #startup
+    Created:  2026-11-22        Updated: 2026-11-22
+    -----------------------------------------------------------------
+    Content:
+      A mobile web app that takes photos of your open fridge and generates quick 15-minute recipes using available ingredients.
+
+=======================================================================
+
+[5] Machine Learning Research Paper Reading (NOTE-005)
+    Category: College         Priority: Medium     Status: In Progress
+    Deadline: 2026-11-28      Tags: #ai, #paper, #research, #transformers
+    Created:  2026-11-22        Updated: 2026-11-22
+    -----------------------------------------------------------------
+    Content:
+      Read Attention Is All You Need and write a 2-page summary on multi-head self-attention mechanisms and positional encodings.
+
+=======================================================================
+
+[6] Portfolio Website Redesign (NOTE-006)
+    Category: Projects        Priority: Medium     Status: Pending
+    Deadline: 2026-12-05      Tags: #frontend, #portfolio, #showcase, #web
+    Created:  2026-11-22        Updated: 2026-11-22
+    -----------------------------------------------------------------
+    Content:
+      Update personal portfolio with latest Python projects GitHub repository links and interactive live demos.
+
+=======================================================================
+
+[7] Annual Health Checkup Booking (NOTE-007)
+    Category: Personal        Priority: Low        Status: Pending
+    Deadline: 2026-11-20      Tags: #doctor, #health, #wellness
+    Created:  2026-11-22        Updated: 2026-11-22
+    -----------------------------------------------------------------
+    Content:
+      Call family clinic to schedule routine dental checkup and complete comprehensive blood panel tests.
+
+=======================================================================
+
+[8] Smart Home IoT Plant Watering System (NOTE-008)
+    Category: Ideas           Priority: Low        Status: Pending
+    Deadline: None            Tags: #arduino, #hardware, #home, #iot
+    Created:  2026-11-22        Updated: 2026-11-22
+    -----------------------------------------------------------------
+    Content:
+      Microcontroller system with soil moisture sensor relay valve and Wi-Fi notification dashboard.
+
+=======================================================================
+
+[9] Database Systems Project Submission (NOTE-009)
+    Category: College         Priority: High       Status: In Progress
+    Deadline: 2026-11-22      Tags: #assignment, #database, #sql, #submit
+    Created:  2026-11-22        Updated: 2026-11-22
+    -----------------------------------------------------------------
+    Content:
+      Finalize PostgreSQL relational schema normalization up to 3NF and submit final project PDF report on student portal.
+
+=======================================================================
+
+[10] Weekly Grocery Checklist (NOTE-010)
+    Category: Personal        Priority: Low        Status: Pending
+    Deadline: 2026-11-24      Tags: #food, #groceries, #shopping
+    Created:  2026-11-22        Updated: 2026-11-22
+    -----------------------------------------------------------------
+    Content:
+      Buy eggs oat milk Greek yogurt sourdough bread spinach bananas dark chocolate and ground coffee beans.
+
+=======================================================================

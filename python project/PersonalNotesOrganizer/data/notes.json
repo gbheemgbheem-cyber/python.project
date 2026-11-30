@@ -1,0 +1,170 @@
+[
+  {
+    "id": "NOTE-001",
+    "title": "Data Structures and Algorithms Exam",
+    "content": "Revise Binary Search Trees AVL rotations Graph BFS/DFS and Dynamic Programming knapsack problem before the midterms.",
+    "category": "College",
+    "tags": [
+      "algorithms",
+      "computer-science",
+      "exam",
+      "study"
+    ],
+    "deadline": "2026-11-25",
+    "priority": "High",
+    "status": "In Progress",
+    "created_at": "2026-11-22T10:44:20",
+    "updated_at": "2026-11-22T10:44:20"
+  },
+  {
+    "id": "NOTE-002",
+    "title": "Hackathon Pitch Presentation",
+    "content": "Prepare 5-minute slide deck covering problem statement architecture demo video and tech stack Q&A for judges.",
+    "category": "Projects",
+    "tags": [
+      "demo",
+      "hackathon",
+      "pitch",
+      "presentation"
+    ],
+    "deadline": "2026-11-23",
+    "priority": "High",
+    "status": "Pending",
+    "created_at": "2026-11-22T10:44:20",
+    "updated_at": "2026-11-22T10:44:20"
+  },
+  {
+    "id": "NOTE-003",
+    "title": "Monthly Apartment Budget Review",
+    "content": "Audit grocery expenses utility bills subscription services and allocate 20% to emergency savings account.",
+    "category": "Personal",
+    "tags": [
+      "budget",
+      "finance",
+      "money",
+      "planning"
+    ],
+    "deadline": "2026-11-15",
+    "priority": "Medium",
+    "status": "Completed",
+    "created_at": "2026-11-22T10:44:20",
+    "updated_at": "2026-11-22T10:44:20"
+  },
+  {
+    "id": "NOTE-004",
+    "title": "AI-Powered Recipe Generator Idea",
+    "content": "A mobile web app that takes photos of your open fridge and generates quick 15-minute recipes using available ingredients.",
+    "category": "Ideas",
+    "tags": [
+      "ai",
+      "python",
+      "recipe",
+      "startup"
+    ],
+    "deadline": null,
+    "priority": "Low",
+    "status": "Pending",
+    "created_at": "2026-11-22T10:44:20",
+    "updated_at": "2026-11-22T10:44:20"
+  },
+  {
+    "id": "NOTE-005",
+    "title": "Machine Learning Research Paper Reading",
+    "content": "Read Attention Is All You Need and write a 2-page summary on multi-head self-attention mechanisms and positional encodings.",
+    "category": "College",
+    "tags": [
+      "ai",
+      "paper",
+      "research",
+      "transformers"
+    ],
+    "deadline": "2026-11-28",
+    "priority": "Medium",
+    "status": "In Progress",
+    "created_at": "2026-11-22T10:44:20",
+    "updated_at": "2026-11-22T10:44:20"
+  },
+  {
+    "id": "NOTE-006",
+    "title": "Portfolio Website Redesign",
+    "content": "Update personal portfolio with latest Python projects GitHub repository links and interactive live demos.",
+    "category": "Projects",
+    "tags": [
+      "frontend",
+      "portfolio",
+      "showcase",
+      "web"
+    ],
+    "deadline": "2026-12-05",
+    "priority": "Medium",
+    "status": "Pending",
+    "created_at": "2026-11-22T10:44:20",
+    "updated_at": "2026-11-22T10:44:20"
+  },
+  {
+    "id": "NOTE-007",
+    "title": "Annual Health Checkup Booking",
+    "content": "Call family clinic to schedule routine dental checkup and complete comprehensive blood panel tests.",
+    "category": "Personal",
+    "tags": [
+      "doctor",
+      "health",
+      "wellness"
+    ],
+    "deadline": "2026-11-20",
+    "priority": "Low",
+    "status": "Pending",
+    "created_at": "2026-11-22T10:44:20",
+    "updated_at": "2026-11-22T10:44:20"
+  },
+  {
+    "id": "NOTE-008",
+    "title": "Smart Home IoT Plant Watering System",
+    "content": "Microcontroller system with soil moisture sensor relay valve and Wi-Fi notification dashboard.",
+    "category": "Ideas",
+    "tags": [
+      "arduino",
+      "hardware",
+      "home",
+      "iot"
+    ],
+    "deadline": null,
+    "priority": "Low",
+    "status": "Pending",
+    "created_at": "2026-11-22T10:44:20",
+    "updated_at": "2026-11-22T10:44:20"
+  },
+  {
+    "id": "NOTE-009",
+    "title": "Database Systems Project Submission",
+    "content": "Finalize PostgreSQL relational schema normalization up to 3NF and submit final project PDF report on student portal.",
+    "category": "College",
+    "tags": [
+      "assignment",
+      "database",
+      "sql",
+      "submit"
+    ],
+    "deadline": "2026-11-22",
+    "priority": "High",
+    "status": "In Progress",
+    "created_at": "2026-11-22T10:44:20",
+    "updated_at": "2026-11-22T10:44:20"
+  },
+  {
+    "id": "NOTE-010",
+    "title": "Weekly Grocery Checklist",
+    "content": "Buy eggs oat milk Greek yogurt sourdough bread spinach bananas dark chocolate and ground coffee beans.",
+    "category": "Personal",
+    "tags": [
+      "food",
+      "groceries",
+      "shopping"
+    ],
+    "deadline": "2026-11-24",
+    "priority": "Low",
+    "status": "Pending",
+    "created_at": "2026-11-22T10:44:21",
+    "updated_at": "2026-11-22T10:44:21"
+  }
+]
